@@ -5,9 +5,7 @@ import PageHero from '../components/sections/PageHero.astro';
 import SectionHeading from '../components/ui/SectionHeading.astro';
 import Button from '../components/ui/Button.astro';
 import Icon from '../components/ui/Icon.astro';
-import PillarGrid from '../components/sections/PillarGrid.astro';
 import CTABand from '../components/sections/CTABand.astro';
-import DeveloperProjects from '../components/sections/DeveloperProjects.astro';
 import { site, waLink } from '../data/site';
 import { getDict, routeHref, tl } from '../lib/i18n';
 import { navLabels } from '../data/navigation';
@@ -68,18 +66,6 @@ const a = t.about;
         </article>
       </aside>
     </div>
-  </section>
-
-  <section class="border-y border-border-sand-light/60 bg-surface-container-low py-space-2xl" aria-labelledby="pillars-title">
-    <div class="container-x">
-      <SectionHeading eyebrow={t.home.pillars.eyebrow} title={t.home.pillars.title} sub={t.home.pillars.sub} align="center" size="md" id="pillars-title" class="mb-space-2xl" />
-      <PillarGrid lang={lang} />
-    </div>
-  </section>
-
-  <section class="container-x py-space-2xl md:py-space-3xl" aria-labelledby="projects-title">
-    <SectionHeading eyebrow={a.projectsEyebrow} title={a.projectsTitle} sub={a.projectsSub} id="projects-title" class="mb-space-xl" />
-    <DeveloperProjects lang={lang} />
   </section>
 
   <CTABand lang={lang} eyebrow={t.cta.eyebrow} title={t.cta.title} text={t.cta.text} button={t.common.bookSiteVisit} />

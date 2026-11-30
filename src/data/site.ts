@@ -70,16 +70,6 @@ export const site = {
 
   areaServed: ['Taxila', 'Khanpur', 'Haripur', 'Wah Cantt', 'Rawalpindi', 'Islamabad'],
 
-  /** Projects completed by Minawa Group (from the data sheet). */
-  developerProjects: [
-    { name: 'Clara Apartments', location: { en: 'Diplomatic Enclave, Islamabad', ur: 'ڈپلومیٹک انکلیو، اسلام آباد' } as L },
-    { name: 'The Royal Enclave — Executive Apartments', location: { en: 'Diplomatic Enclave, Islamabad', ur: 'ڈپلومیٹک انکلیو، اسلام آباد' } as L },
-    { name: 'Park Tower — Luxury Apartments', location: { en: 'F-10/3, Islamabad', ur: 'ایف-10/3، اسلام آباد' } as L },
-    { name: 'Oakwood Cottages', location: { en: 'Bhurban, Murree', ur: 'بھوربن، مری' } as L },
-    { name: 'Country Club Apartments', location: { en: 'New Murree Expressway, Islamabad', ur: 'نیو مری ایکسپریس وے، اسلام آباد' } as L },
-    { name: 'Wakefield Gardens', location: { en: 'Khanpur, Taxila', ur: 'خانپور، ٹیکسلا' } as L },
-  ],
-
   /** No social accounts yet. Fill these in and they will render automatically. */
   socials: {
     facebook: '' as string,

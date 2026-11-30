@@ -207,14 +207,11 @@ export const en = {
     title: 'About Taxila Satellite Township',
     sub: 'An NOC-approved residential township by Minawa Group, adjacent to UET Taxila.',
     storyEyebrow: 'Our Story',
-    storyTitle: 'Location, planning & a proven developer',
+    storyTitle: 'A Well-Planned Community for Modern Living',
     body: [
-      'Taxila Satellite Township is a residential township developed by Minawa Group, located adjacent to the University of Engineering & Technology (UET) Taxila.',
-      'The township lies in Mouza Toffkian, Tehsil Khanpur, District Haripur, with its site office on Canal Road. Its setting beside a major university campus, in the historic Taxila valley, offers a calm residential environment with everyday convenience close at hand.',
-      'Spread over 164 Kanal 10 Marla, the township organises residential plots into Blocks A, B, C and E, connected by a planned road network.',
-      'A substantial 67.384 Kanal is set aside for amenities — parks and open spaces, a mosque, commercial areas, public buildings, a graveyard and roads — of which 22 Kanal has already been transferred.',
-      'The scheme is NOC-approved by TMA Khanpur, and the community is already taking shape across the four blocks.',
-      'Minawa Group brings experience from completed projects in Islamabad, Murree and Taxila, from apartments in the Diplomatic Enclave to cottages in Bhurban.',
+      'Taxila Satellite Township is a thoughtfully planned residential community located adjacent to the University of Engineering and Technology (UET), Taxila, in the scenic Taxila Valley, Mouza Toffkian, Tehsil Khanpur, District Haripur.',
+      'Designed to make quality residential living accessible, the township focuses on practical planning, a peaceful environment and essential community facilities. It offers families an opportunity to build their homes in a well-organised residential neighbourhood.',
+      'Its convenient location, proximity to a major educational institution and access to surrounding urban centres make it an attractive place to live, grow and build a future.',
     ],
     quote:
       'A planned, NOC-approved township beside UET Taxila — for families who value a calm setting and investors looking for steady long-term value.',
@@ -225,9 +222,6 @@ export const en = {
       salesLabel: 'Direct Inquiries & Sales',
       imageAlt: 'Arcaded single-storey building with a green lawn at Taxila Satellite Township',
     },
-    projectsEyebrow: 'The Developer',
-    projectsTitle: 'Projects Completed by Minawa Group',
-    projectsSub: 'Taxila Satellite Township is backed by a developer with completed projects across Islamabad, Murree and Taxila.',
   },
 
   plots: {
