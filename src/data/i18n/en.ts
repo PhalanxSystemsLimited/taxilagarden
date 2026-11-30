@@ -205,7 +205,6 @@ export const en = {
       'About Taxila Satellite Township — an NOC-approved residential township by Minawa Group, adjacent to UET Taxila in Toffkian, Tehsil Khanpur, District Haripur.',
     eyebrow: 'About the Scheme & Developer',
     title: 'About Taxila Satellite Township',
-    sub: 'An NOC-approved residential township by Minawa Group, adjacent to UET Taxila.',
     storyEyebrow: 'Our Story',
     storyTitle: 'A Well-Planned Community for Modern Living',
     body: [
@@ -213,9 +212,6 @@ export const en = {
       'Designed to make quality residential living accessible, the township focuses on practical planning, a peaceful environment and essential community facilities. It offers families an opportunity to build their homes in a well-organised residential neighbourhood.',
       'Its convenient location, proximity to a major educational institution and access to surrounding urban centres make it an attractive place to live, grow and build a future.',
     ],
-    quote:
-      'A planned, NOC-approved township beside UET Taxila — for families who value a calm setting and investors looking for steady long-term value.',
-    quoteCite: '',
     office: {
       eyebrow: 'Minawa Group — Site Office',
       text: 'Our site office on Canal Road, Toffkian welcomes families and investors for consultations and guided site visits.',

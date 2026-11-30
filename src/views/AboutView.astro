@@ -18,7 +18,7 @@ const a = t.about;
 ---
 
 <BaseLayout title={a.seoTitle} description={a.seoDescription}>
-  <PageHero lang={lang} eyebrow={a.eyebrow} title={a.title} sub={a.sub} crumb={tl(navLabels.about, lang)} />
+  <PageHero lang={lang} eyebrow={a.eyebrow} title={a.title} crumb={tl(navLabels.about, lang)} />
 
   <section class="container-x py-space-2xl md:py-space-3xl" aria-labelledby="story-title">
     <div class="grid grid-cols-1 gap-space-2xl lg:grid-cols-12">
@@ -30,21 +30,6 @@ const a = t.about;
       </div>
 
       <aside class="space-y-space-lg lg:col-span-5">
-        <figure class="relative rounded-2xl border border-secondary/30 bg-primary-container p-space-xl text-surface-bright shadow-xl" data-reveal>
-          <Icon name="format_quote" size={44} class="mb-2 text-gold-antique-light" />
-          <blockquote class="font-display text-headline-sm italic leading-relaxed text-surface-bright">
-            “{a.quote}”
-          </blockquote>
-          {
-            a.quoteCite && (
-              <figcaption class="mt-space-md flex items-center gap-2 font-label text-label-badge uppercase text-secondary-fixed">
-                <span class="h-px w-6 bg-current" />
-                {a.quoteCite}
-              </figcaption>
-            )
-          }
-        </figure>
-
         <article class="overflow-hidden rounded-2xl border border-border-sand-medium/70 bg-surface-cream-card shadow-tier2 lg:sticky lg:top-28" data-reveal>
           <div class="relative h-56 overflow-hidden sm:h-64" data-reveal-clip>
             <Image src={officeImg} alt={a.office.imageAlt} width={900} sizes="(min-width: 1024px) 480px, 100vw" class="h-full w-full object-cover" data-parallax="6" loading="lazy" />
