@@ -172,9 +172,8 @@ export const en = {
       'Its convenient location, proximity to a major educational institution and access to surrounding urban centres make it an attractive place to live, grow and build a future.',
     ],
     office: {
-      eyebrow: 'Minawa Group — Site Office',
+      eyebrow: 'Taxila Satellite Township — Site Office',
       text: 'Our site office on Canal Road, Toffkian welcomes families and investors for consultations and guided site visits.',
-      salesLabel: 'Direct Inquiries & Sales',
       imageAlt: 'Arcaded single-storey building with a green lawn at Taxila Satellite Township',
     },
   },

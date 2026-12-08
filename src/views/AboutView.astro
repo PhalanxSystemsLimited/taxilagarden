@@ -4,8 +4,6 @@ import BaseLayout from '../layouts/BaseLayout.astro';
 import PageHero from '../components/sections/PageHero.astro';
 import SectionHeading from '../components/ui/SectionHeading.astro';
 import Button from '../components/ui/Button.astro';
-import Icon from '../components/ui/Icon.astro';
-import { site, waLink } from '../data/site';
 import { getDict, routeHref, tl } from '../lib/i18n';
 import { navLabels } from '../data/navigation';
 import officeImg from '../assets/images/site-office-arcade.jpg';
@@ -36,13 +34,6 @@ const a = t.about;
           <div class="p-space-lg">
             <p class="eyebrow mb-2">{a.office.eyebrow}</p>
             <p class="font-body text-body-sm text-on-surface-variant">{a.office.text}</p>
-            <div class="mt-space-md rounded-lg border border-border-sand-light bg-surface-container/60 p-space-md">
-              <p class="font-label text-label-badge uppercase text-text-muted-dark">{a.office.salesLabel}</p>
-              <a href={waLink()} target="_blank" rel="noopener noreferrer" class="mt-1 inline-flex min-h-11 items-center gap-2 font-display text-headline-sm text-on-surface hover:text-secondary">
-                <Icon name="chat" size={20} class="text-brand-whatsapp" />
-                <span>{t.common.whatsapp}: <span dir="ltr">{site.whatsapp.display}</span></span>
-              </a>
-            </div>
             <div class="mt-space-md">
               <Button variant="primary" href={routeHref('plots', lang)} iconEnd="arrow_forward" full>{t.common.viewPlotCategories}</Button>
             </div>
