@@ -3,7 +3,6 @@ import BaseLayout from '../layouts/BaseLayout.astro';
 import PageHero from '../components/sections/PageHero.astro';
 import Icon from '../components/ui/Icon.astro';
 import AmenityGrid from '../components/sections/AmenityGrid.astro';
-import CTABand from '../components/sections/CTABand.astro';
 import { navLabels } from '../data/navigation';
 import { getDict, tl } from '../lib/i18n';
 import type { Lang } from '../data/types';
@@ -24,5 +23,4 @@ const a = t.amenities;
     <AmenityGrid lang={lang} />
   </section>
 
-  <CTABand lang={lang} />
 </BaseLayout>

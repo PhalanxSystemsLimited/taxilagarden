@@ -5,7 +5,6 @@ import SectionHeading from '../components/ui/SectionHeading.astro';
 import Badge from '../components/ui/Badge.astro';
 import PlotCard from '../components/sections/PlotCard.astro';
 import PlotCompareTable from '../components/sections/PlotCompareTable.astro';
-import CTABand from '../components/sections/CTABand.astro';
 import { plots } from '../data/plots';
 import { navLabels } from '../data/navigation';
 import { getDict, tl } from '../lib/i18n';
@@ -37,5 +36,4 @@ const p = t.plots;
     </div>
   </section>
 
-  <CTABand lang={lang} eyebrow={t.cta.eyebrow} title={t.cta.title} text={t.cta.text} button={t.common.bookSiteVisit} />
 </BaseLayout>

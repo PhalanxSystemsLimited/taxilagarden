@@ -5,7 +5,6 @@ import PageHero from '../components/sections/PageHero.astro';
 import SectionHeading from '../components/ui/SectionHeading.astro';
 import Button from '../components/ui/Button.astro';
 import Icon from '../components/ui/Icon.astro';
-import CTABand from '../components/sections/CTABand.astro';
 import { site, waLink } from '../data/site';
 import { getDict, routeHref, tl } from '../lib/i18n';
 import { navLabels } from '../data/navigation';
@@ -53,5 +52,4 @@ const a = t.about;
     </div>
   </section>
 
-  <CTABand lang={lang} eyebrow={t.cta.eyebrow} title={t.cta.title} text={t.cta.text} button={t.common.bookSiteVisit} />
 </BaseLayout>

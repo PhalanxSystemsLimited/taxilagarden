@@ -3,7 +3,6 @@ import Icon from '../ui/Icon.astro';
 import Button from '../ui/Button.astro';
 import StatStrip from './StatStrip.astro';
 import { heroImage } from '../../lib/images';
-import { waLink } from '../../data/site';
 import { getDict, routeHref } from '../../lib/i18n';
 import type { Lang } from '../../data/types';
 
@@ -61,10 +60,6 @@ const img = await heroImage();
     <div class="mb-space-2xl flex w-full max-w-2xl flex-col items-stretch justify-center gap-space-sm sm:flex-row sm:flex-wrap sm:items-center sm:gap-space-md md:mb-space-3xl" data-hero-fade>
       <Button variant="primary" size="lg" href={routeHref('plots', lang)} iconEnd="arrow_forward" magnetic>
         {t.common.viewPlotCategories}
-      </Button>
-      <Button variant="whatsapp" size="lg" href={waLink()} external icon="chat">{t.common.whatsappSales}</Button>
-      <Button variant="heritage" size="lg" href={routeHref('contact', lang)} inquiry icon="calendar_today">
-        {t.common.bookSiteVisit}
       </Button>
     </div>
 

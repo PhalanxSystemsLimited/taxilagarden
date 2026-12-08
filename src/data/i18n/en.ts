@@ -24,10 +24,6 @@ export const en = {
     close: 'Close',
     project: 'Project',
     whatsapp: 'WhatsApp',
-    whatsappSales: 'WhatsApp Sales',
-    chatOnWhatsapp: 'Chat on WhatsApp',
-    bookVisit: 'Book a Visit',
-    bookSiteVisit: 'Book a Site Visit',
     viewPlotCategories: 'View Plot Categories',
     inquire: 'Inquire',
     planned: 'Planned',
@@ -81,10 +77,6 @@ export const en = {
   },
 
   form: {
-    modalEyebrow: 'Direct Sales Inquiry',
-    modalTitle: 'Quick Inquiry',
-    modalTitlePlot: 'Inquiry: {size}',
-    modalSub: 'Share your details and our team will reply on WhatsApp.',
     contactTitle: 'Inquiry Request',
     contactSub: 'Fill in your details below and our team will get back to you on WhatsApp.',
     name: 'Full Name',
@@ -99,8 +91,6 @@ export const en = {
     required: 'required',
     submit: 'Submit Inquiry',
     submitHint: 'Opens WhatsApp with your details pre-filled — no data is stored on this website.',
-    whatsappDirect: 'WhatsApp',
-    orChat: 'Prefer to chat directly?',
     cancel: 'Cancel',
     errorName: 'Please enter your full name.',
     errorPhone: 'Enter a valid Pakistani mobile number, e.g. 0300 1234567 or +92 300 1234567.',
@@ -217,10 +207,6 @@ export const en = {
     title: 'Amenities for Everyday Living',
     sub: '67.384 Kanal of the township is set aside for amenities — parks, a mosque, commercial areas, public buildings, a graveyard and roads.',
     plannedNote: 'Of the 67.384 Kanal of amenity land, 22 Kanal has already been transferred.',
-    ctaEyebrow: 'See It for Yourself',
-    ctaTitle: 'Schedule a Guided Family Site Tour',
-    ctaText: 'See the township, its roads and the homes already built, firsthand.',
-    ctaButton: 'Request Site Tour',
   },
 
   approvals: {

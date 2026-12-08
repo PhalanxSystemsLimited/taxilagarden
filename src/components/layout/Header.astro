@@ -1,8 +1,7 @@
 ---
 import Icon from '../ui/Icon.astro';
-import Button from '../ui/Button.astro';
 import Logo from './Logo.astro';
-import { site, waLink } from '../../data/site';
+import { site } from '../../data/site';
 import { headerNav, allNav, navLabels } from '../../data/navigation';
 import { getDict, routeHref, isActive, localizePath, neutralPath, tl } from '../../lib/i18n';
 import type { Lang } from '../../data/types';
@@ -111,12 +110,6 @@ const primaryPhone = site.phones[0]!;
       </nav>
 
       <div class="flex items-center gap-space-sm">
-        <Button variant="whatsapp" size="sm" href={waLink()} external icon="chat" class="max-md:hidden">
-          {t.common.whatsappSales}
-        </Button>
-        <Button variant="primary" size="sm" href={routeHref('contact', lang)} inquiry magnetic class="max-sm:hidden">
-          {t.common.bookVisit}
-        </Button>
         <button
           type="button"
           class="inline-flex h-11 w-11 items-center justify-center rounded-full bg-primary-container text-surface-bright transition-colors hover:bg-dark-brown-elevated xl:hidden"
@@ -176,11 +169,7 @@ const primaryPhone = site.phones[0]!;
         ))
       }
     </ul>
-    <div class="menu-item mt-8 grid gap-3 sm:grid-cols-2" style="--i:9">
-      <Button variant="primary" href={routeHref('contact', lang)} inquiry full icon="calendar_today">{t.common.bookSiteVisit}</Button>
-      <Button variant="whatsapp" href={waLink()} external full icon="chat">{t.common.whatsappSales}</Button>
-    </div>
-    <div class="menu-item mt-6 space-y-1 text-body-sm text-primary-fixed-dim" style="--i:10">
+    <div class="menu-item mt-8 space-y-1 text-body-sm text-primary-fixed-dim" style="--i:10">
       {
         site.phones.map((p) => (
           <a href={`tel:${p.tel}`} class="flex min-h-11 items-center gap-2 hover:text-white">

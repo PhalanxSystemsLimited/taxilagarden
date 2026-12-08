@@ -93,8 +93,7 @@ const opts = plotOptions.map((o) => ({ value: o.value, label: tl(o.label, lang) 
               </div>
             </div>
           </div>
-          <div class="mt-space-lg grid gap-2 sm:grid-cols-2">
-            <Button variant="whatsapp" href={waLink()} external icon="chat" full>{t.common.whatsappSales}</Button>
+          <div class="mt-space-lg">
             <Button variant="heritage" href={`tel:${site.phones[0]!.tel}`} icon="call" full>{t.common.callUs}</Button>
           </div>
         </div>
