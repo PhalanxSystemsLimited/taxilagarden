@@ -6,6 +6,7 @@ import nastaliq400 from '@fontsource/noto-nastaliq-urdu/files/noto-nastaliq-urdu
 import SEO from '../components/layout/SEO.astro';
 import Header from '../components/layout/Header.astro';
 import Footer from '../components/layout/Footer.astro';
+import PoweredBy from '../components/layout/PoweredBy.astro';
 import FloatingActions from '../components/layout/FloatingActions.astro';
 import Logo from '../components/layout/Logo.astro';
 import { dirOf, getDict, htmlLang } from '../lib/i18n';
@@ -87,6 +88,7 @@ const { title, description = t.meta.defaultDescription, noindex = false } = Astr
     </main>
 
     <Footer lang={lang} />
+    <PoweredBy />
     <FloatingActions lang={lang} />
 
 

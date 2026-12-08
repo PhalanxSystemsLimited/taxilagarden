@@ -1,0 +1,139 @@
+---
+/**
+ * "Powered by Phalanx Systems Limited" credit band, shown below the site footer.
+ * Adapted from the Phalanx footer banner to the TGHS theme (night-olive + antique gold).
+ */
+import { Image } from 'astro:assets';
+import logo from '../../assets/images/phalanx-logo.webp';
+---
+
+<div class="phx-band" lang="en" dir="ltr">
+  <a class="phx-credit" href="https://phalanxsystemsltd.com/" target="_blank" rel="noopener" aria-label="Powered by Phalanx Systems Limited (opens in a new tab)">
+    <span class="phx-rule">
+      <i></i>
+      <Image src={logo} alt="" width={44} height={44} layout="fixed" loading="lazy" />
+      <i></i>
+    </span>
+    <span class="phx-name">
+      <small>Powered by</small>
+      <b>Phalanx Systems</b>
+      <em>Limited</em>
+    </span>
+    <span class="phx-tagline">Thoughtful websites, built to earn trust.</span>
+  </a>
+</div>
+
+<style>
+  .phx-band {
+    --phx-accent: var(--color-gold-antique);
+    --phx-line: rgb(212 169 75 / 0.6);
+    --phx-halo: rgb(212 169 75 / 0.12);
+    --phx-glow: rgb(212 169 75 / 0.5);
+    --phx-ink: var(--color-surface-bright);
+    --phx-muted: var(--color-primary-fixed-dim);
+    display: flex;
+    justify-content: center;
+    padding: 36px 20px 40px;
+    background: #12140f; /* a shade deeper than the footer, so it reads as its own band */
+    border-top: 1px solid rgb(212 169 75 / 0.18);
+  }
+  .phx-credit {
+    display: grid;
+    justify-items: center;
+    gap: 14px;
+    width: min(620px, 100%);
+    color: var(--phx-ink);
+    text-decoration: none;
+  }
+  .phx-rule {
+    display: flex;
+    align-items: center;
+    gap: 20px;
+    width: 100%;
+  }
+  .phx-rule i {
+    flex: 1;
+    height: 1px;
+    background: linear-gradient(90deg, transparent, var(--phx-line));
+  }
+  .phx-rule i:last-child {
+    background: linear-gradient(270deg, transparent, var(--phx-line));
+  }
+  .phx-rule :global(img) {
+    display: block;
+    width: 44px;
+    height: 44px;
+    border-radius: 50%;
+    box-shadow:
+      0 0 0 1px var(--phx-accent),
+      0 0 0 6px var(--phx-halo),
+      0 0 34px -4px var(--phx-glow);
+    transition: transform 0.9s cubic-bezier(0.2, 0.8, 0.2, 1);
+  }
+  .phx-name {
+    display: grid;
+    justify-items: center;
+    gap: 7px;
+    line-height: 1;
+  }
+  .phx-name small {
+    font-family: var(--font-body);
+    font-size: 10px;
+    font-weight: 500;
+    letter-spacing: 0.42em;
+    text-transform: uppercase;
+    color: var(--phx-muted);
+    padding-left: 0.42em;
+  }
+  .phx-name b {
+    font-family: 'Space Grotesk', ui-sans-serif, system-ui, sans-serif;
+    font-weight: 700;
+    font-size: clamp(17px, 2.2vw, 22px);
+    letter-spacing: 0.26em;
+    text-transform: uppercase;
+    white-space: nowrap;
+    padding-left: 0.26em;
+    color: var(--phx-ink);
+    transition: color 0.35s;
+  }
+  .phx-name em {
+    font-family: 'Space Grotesk', ui-sans-serif, system-ui, sans-serif;
+    font-style: normal;
+    font-weight: 600;
+    font-size: 9px;
+    letter-spacing: 0.7em;
+    text-transform: uppercase;
+    color: var(--phx-accent);
+    padding-left: 0.7em;
+  }
+  .phx-tagline {
+    font-family: 'Manrope', ui-sans-serif, system-ui, sans-serif;
+    font-size: 12.5px;
+    font-style: italic;
+    letter-spacing: 0.04em;
+    color: var(--phx-muted);
+    text-align: center;
+  }
+  .phx-credit:hover .phx-rule :global(img) {
+    transform: rotate(360deg);
+  }
+  .phx-credit:hover .phx-name b {
+    color: var(--phx-accent);
+  }
+  .phx-credit:focus-visible {
+    outline: 2px solid var(--phx-accent);
+    outline-offset: 8px;
+    border-radius: 8px;
+  }
+  @media (prefers-reduced-motion: reduce) {
+    .phx-rule :global(img),
+    .phx-name b {
+      transition: none;
+    }
+  }
+  @media (max-width: 900px) {
+    .phx-credit {
+      width: min(300px, 80%);
+    }
+  }
+</style>
