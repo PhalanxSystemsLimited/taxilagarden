@@ -133,11 +133,6 @@ export const en = {
       readStory: 'Read the Full Story',
       legal: 'View Approvals & NOC',
     },
-    pillars: {
-      eyebrow: 'Why Taxila Satellite Township',
-      title: 'Key Pillars of Taxila Satellite Township',
-      sub: 'Four reasons families and investors choose Taxila Satellite Township.',
-    },
     plots: {
       eyebrow: 'Plot Categories',
       title: 'Plot Categories',
@@ -164,32 +159,6 @@ export const en = {
     },
   },
 
-  pillars: [
-    {
-      icon: 'verified',
-      title: 'NOC Approved',
-      text: 'Approved by TMA Khanpur, with amenity land formally set aside.',
-      tag: 'TMA Khanpur',
-    },
-    {
-      icon: 'school',
-      title: 'Adjacent to UET Taxila',
-      text: 'Next to the University of Engineering & Technology, in Mouza Toffkian, Tehsil Khanpur.',
-      tag: 'Prime Location',
-    },
-    {
-      icon: 'workspace_premium',
-      title: 'Minawa Group Track Record',
-      text: 'Developed by Minawa Group — builders of Clara Apartments, The Royal Enclave, Park Tower and more.',
-      tag: 'Proven Developer',
-    },
-    {
-      icon: 'park',
-      title: 'Integrated Amenities',
-      text: '67.384 Kanal set aside for parks, a mosque, commercial areas, public buildings and roads.',
-      tag: '67.384 Kanal',
-    },
-  ],
 
   cta: {
     eyebrow: 'Contact Our Team',

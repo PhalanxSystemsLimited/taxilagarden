@@ -6,7 +6,6 @@ import SectionHeading from '../components/ui/SectionHeading.astro';
 import Button from '../components/ui/Button.astro';
 import Badge from '../components/ui/Badge.astro';
 import Icon from '../components/ui/Icon.astro';
-import PillarGrid from '../components/sections/PillarGrid.astro';
 import PlotCard from '../components/sections/PlotCard.astro';
 import AmenityGrid from '../components/sections/AmenityGrid.astro';
 import GalleryGrid from '../components/sections/GalleryGrid.astro';
@@ -76,14 +75,6 @@ const topo = ['entrance-gate', 'site-office', 'mosque-hills'].map(galleryById);
           <Button variant="ghost" href={routeHref('approvals', lang)} iconEnd="verified_user" class="text-terracotta!">{h.vision.legal}</Button>
         </div>
       </div>
-    </div>
-  </section>
-
-  <!-- KEY PILLARS -->
-  <section class="border-y border-border-sand-light/60 bg-surface-container-low py-space-2xl" aria-labelledby="pillars-title">
-    <div class="container-x">
-      <SectionHeading eyebrow={h.pillars.eyebrow} title={h.pillars.title} sub={h.pillars.sub} align="center" size="md" id="pillars-title" class="mb-space-2xl" />
-      <PillarGrid lang={lang} />
     </div>
   </section>
 
